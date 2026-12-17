@@ -11,5 +11,5 @@
 
 <img src="https://github.com/contatomariaeduardacunha-dot/Easy-Shopping/blob/main/assets/girl%20phone%20projeto%20para%20pc%20.png?raw=true">
 <br>
-<img src="https://github.com/contatomariaeduardacunha-dot/Easy-Shopping/blob/main/assets/girls%20phone%20projeto%20para%20celular.png?raw=true">
+
 
